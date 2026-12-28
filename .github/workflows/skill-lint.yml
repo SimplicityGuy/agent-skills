@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: agent-sh/agnix@be90e22ebdfb216b12367209f5f19a4483678c19 # v0.66.2
+      - uses: agent-sh/agnix@ebe178cc00729d8a1b5ad7f832320bd7dc8f0bed # v0.67.1
         with:
           path: skills
           config: .agnix.toml
